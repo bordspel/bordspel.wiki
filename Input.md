@@ -7,13 +7,13 @@ The `Input` Class is used to an input to a `Layer`
 Used to identify the `Element`
 
 * x=0\
-Starting position of the button.
+Starting position of the input.
 * y=0\
-Starting position of the button.
+Starting position of the input.
 * w=0\
-Width of the button.
+Width of the input.
 * h=0\
-Height of the button.
+Height of the input.
 * placeholder=""\
 Text inside of the input when the user has NOT entered any text.
 * maxLength=14\
