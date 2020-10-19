@@ -2,6 +2,11 @@
 
 The `Element` Class in an Abstract Class which can be inherited to create new objects.
 
+### Initiation
+`__init__(id)`
+* id\
+Used to identify the `Element`
+
 ### Basic Usage
 `#getID()`\
 Returns the ID which got passed to the `Element` at creation. Used to identify `Elements`.
