@@ -18,7 +18,7 @@ Returns if the `Element` is hidden.
 Makes the `Element` invisible.
 
 `#show()`\
-Make the `Element` visible.
+Makes the `Element` visible.
 
 `#remove()`\
 Removes the `Element` from it's `Layer`.\
