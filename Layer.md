@@ -7,6 +7,9 @@ The `Layer` Class in an Abstract Class which is used to easily switch between sc
 * name\
 The name to be able to easily identify the Layer.
 
+### Public Variables
+* `String#name`
+
 ### Basic Usage
 `Element#getElementById(id)`\
 Returns the first `Element` which has that id.
