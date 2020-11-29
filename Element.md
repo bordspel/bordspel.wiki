@@ -1,6 +1,6 @@
 # Element
 
-The `Element` Class in an Abstract Class which can be inherited to create new objects.
+The `Element` Class in an Abstract Class which is used to draw, listen for keys or listen for mouse.
 
 ### Initiation
 `layer.createElement(ID, x, y)`
