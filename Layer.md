@@ -9,6 +9,7 @@ The name to be able to easily identify the Layer.
 
 ### Public Variables
 * `String#name`
+* `Boolean#keyPressed`
 
 ### Basic Usage
 `Element#getElementById(id)`\
