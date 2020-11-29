@@ -25,20 +25,20 @@ Removes the `Element` from it's `Layer`.\
 Note: This might behave weird when the `Element` gets added to multiple `Layers`
 
 ### Listeners
-`#mouseFunction(callback)`\
+`#registerMouseListener(callback)`\
 Adds the callback function to the list of functions which get called at `mouseClicked(), mouseMoved(), mousePressed() and mouseReleased()`
 
-`#removeMouseFunction(callback)`\
+`#unregisterMouseListener(callback)`\
 Removes the callback function from the list of functions which get called at `mouseClicked(), mouseMoved(), mousePressed() and mouseReleased()`
 
-`#drawFunction(callback)`\
+`#registerDrawFunction(callback)`\
 Adds the callback function to the list of functions which get called at `draw()`
 
-`#removeDrawFunction(callback)`\
+`#unregisterDrawFunction(callback)`\
 Removes the callback function from the list of functions which get called at `draw()`
 
-`#keyFunction(callback)`\
+`#registerKeyFunction(callback)`\
 Adds the callback function to the list of functions which get called at `keyTyped()`
 
-`#removeKeyFunction(callback)`\
+`#unregisterKeyFunction(callback)`\
 Removes the callback function from the list of functions which get called at `keyTyped()`
