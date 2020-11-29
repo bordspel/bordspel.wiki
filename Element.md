@@ -24,10 +24,6 @@ Makes the `Element` invisible.
 `#show()`\
 Makes the `Element` visible.
 
-`#remove()`\
-Removes the `Element` from it's `Layer`.\
-Note: This might behave weird when the `Element` gets added to multiple `Layers`
-
 ### Listeners
 `#registerMouseListener(callback)`\
 Adds the callback function to the list of functions which get called at `mouseClicked(), mouseMoved(), mousePressed() and mouseReleased()`
