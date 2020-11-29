@@ -14,7 +14,7 @@ Listen for all keystrokes and prints them. Because we are NOT checking `event.ty
 def keyListener(event):
     print(event.key)
 
-element = layer.createElement("my_element", 100, 100)
+element = layer.createElement("my_element", 0, 0)
 element.registerKeyListener(keyListener)
 ```
 
@@ -24,7 +24,7 @@ def keyListener(event):
     if event.type == "TYPE":
         print(event.key)
 
-element = layer.createElement("my_element", 100, 100)
+element = layer.createElement("my_element", 0, 0)
 element.registerKeyListener(keyListener)
 ```
 
@@ -35,6 +35,6 @@ def keyListener(event):
         print("Spacebar got pressed.")
         element.unregisterKeyListener(keyListener)
 
-element = layer.createElement("my_element", 100, 100)
+element = layer.createElement("my_element", 0, 0)
 element.registerKeyListener(keyListener)
 ```
