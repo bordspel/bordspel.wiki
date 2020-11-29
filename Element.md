@@ -11,6 +11,12 @@ x coordinate of the `element`.
 * y\
 y coordinate of the `Element`.
 
+### Public Variables
+* `String#id`
+* `Int#x`
+* `Int#y`
+* `boolean#hidden`
+
 ### Basic Usage
 `#getID()`\
 Returns the ID which got passed to the `Element` at creation. Used to identify `Elements`.
