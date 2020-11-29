@@ -3,9 +3,13 @@
 The `Element` Class in an Abstract Class which can be inherited to create new objects.
 
 ### Initiation
-`__init__(id)`
+`layer.createElement(ID, x, y)`
 * id\
 Used to identify the `Element`
+* x\
+x coordinate of the `element`.
+* y\
+y coordinate of the `Element`.
 
 ### Basic Usage
 `#getID()`\
