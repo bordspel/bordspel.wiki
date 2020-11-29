@@ -1,6 +1,6 @@
 ### Usage
 `def nameOfMyMouseListener(event):`\
-Note: The parameter `event` is necessary.
+Note: The parameter `event` is mandatory.
 
 ### Event
 * `event.type` - The type of the event: `"PRESS"`, `"CLICK"`, `"RELEASE"`, `"DRAG"`, `"WHEEL"`, `"MOVE"`, `"ENTER"`, `"EXIT"`
