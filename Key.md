@@ -1,5 +1,5 @@
 ### Usage
-`def keyListener(event):`\
+`def nameOfMyKeyListener(event):`\
 Note: The parameter `event` is necessary. 
 
 ### Event
